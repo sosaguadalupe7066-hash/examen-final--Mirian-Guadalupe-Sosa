@@ -1,7 +1,7 @@
 # Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity: **https://www.perplexity.ai/session/ac0e8ea5-f43a-4563-9a84-c7d5da41df91?sm=d
----
+--- 
 
 ## Búsqueda 1
 - **Pregunta que hice:** necesito una respuesta clara en base a esa pregunta con argumentos claros y consisos.¿Cuál es el marco normativo de la convivencia escolar en Misiones —verificando la Ley 26.892, la Ley 26.061 y la normativa provincial vigente— y cómo define el rol del preceptor en cuanto a qué le corresponde hacer, a quién se deriva y qué dice exactamente la norma en cada caso? Respondé de forma clara, concisa y estructurada con viñetas, citando artículos o resoluciones oficiales."
